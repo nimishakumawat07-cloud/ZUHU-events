@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Build your career with Zuhu Hub, an event management company creating extraordinary experiences. Explore opportunities, our culture and career growth.">
+  <title>Careers at Zuhu Hub | Create Moments. Build Experiences.</title>
+  <style>
+    :root{
+      --purple:#54258a;--purple-dark:#321451;--purple-light:#f3edfa;
+      --gold:#d6a84f;--ink:#24202b;--muted:#706a78;--cream:#fffdf9;
+      --white:#fff;--line:#ece7f0;--shadow:0 18px 50px rgba(43,20,66,.11);
+      --radius:22px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    button,input,select,textarea{font:inherit}
+    .container{width:min(1140px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--purple-dark);color:#f7efff;text-align:center;padding:8px 15px;font-size:.83rem;letter-spacing:.03em}
+    header{position:sticky;top:0;z-index:100;background:rgba(255,253,249,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(236,231,240,.8)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:10px;font-size:1.35rem;font-weight:850;letter-spacing:-.04em;color:var(--purple-dark)}
+    .brand-mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,var(--purple),#8b58bd);display:grid;place-items:center;color:#fff;font-weight:900;box-shadow:0 7px 18px #54258a33}
+    .brand span:last-child{color:var(--gold)}
+    .nav-links{display:flex;align-items:center;gap:24px;font-size:.9rem;font-weight:650;color:#514a58}
+    .nav-links a:hover{color:var(--purple)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:12px 21px;font-weight:750;cursor:pointer;transition:.2s ease}
+    .nav-cta,.btn-primary{background:var(--purple);color:#fff;box-shadow:0 8px 20px #54258a2b}
+    .nav-cta:hover,.btn-primary:hover{background:var(--purple-dark);transform:translateY(-2px)}
+    .menu-btn{display:none;background:none;border:0;font-size:1.6rem;color:var(--purple);cursor:pointer}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#241039 0%,#492071 55%,#70439a 100%);color:#fff;padding:94px 0 88px}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;pointer-events:none}
+    .hero:before{width:520px;height:520px;right:-100px;top:-190px}
+    .hero:after{width:350px;height:350px;right:20px;top:-100px}
+    .hero-grid{display:grid;grid-template-columns:1fr;gap:0;align-items:center;position:relative;z-index:1;max-width:850px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;margin-bottom:18px}
+    .eyebrow:before{content:"";width:28px;height:2px;background:var(--gold)}
+    h1{font-size:clamp(2.8rem,5.6vw,5rem);line-height:1.04;letter-spacing:-.055em;margin-bottom:22px;max-width:680px}
+    h1 em{font-style:normal;color:#edc978}
+    .hero-copy{color:#e6dced;max-width:570px;font-size:1.08rem;margin-bottom:30px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px}
+    .btn-outline{border:1px solid #ffffff80;color:#fff;background:#ffffff0d}
+    .btn-outline:hover{background:#ffffff20}
+    .hero-note{font-size:.82rem;color:#d4c4e1;margin-top:23px}
+    section{padding:82px 0}
+    .section-head{text-align:center;max-width:700px;margin:0 auto 42px}
+    .section-kicker{color:var(--purple);font-size:.76rem;font-weight:850;letter-spacing:.15em;text-transform:uppercase;margin-bottom:10px}
+    h2{font-size:clamp(2rem,3.5vw,3rem);letter-spacing:-.045em;line-height:1.13;margin-bottom:14px}
+    .section-head p,.muted{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr;gap:0;align-items:center;max-width:900px}
+    .about-copy h2{margin-bottom:18px}
+    .about-copy p{color:var(--muted);margin-bottom:15px}
+    .mission-vision{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:25px}
+    .mini-card{padding:19px;border:1px solid var(--line);border-radius:17px;background:#fff}
+    .mini-card b{color:var(--purple);display:block;margin-bottom:5px}
+    .mini-card p{font-size:.9rem;margin:0}
+    .services{background:#f7f3fa}
+    .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service-card,.value-card,.benefit-card{background:#fff;border:1px solid var(--line);border-radius:19px;padding:25px;transition:.22s}
+    .service-card:hover,.value-card:hover,.benefit-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .icon{width:48px;height:48px;border-radius:15px;background:var(--purple-light);display:grid;place-items:center;font-size:1.45rem;margin-bottom:17px}
+    h3{font-size:1.12rem;margin-bottom:8px}
+    .service-card p,.value-card p,.benefit-card p{color:var(--muted);font-size:.92rem}
+    .values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .value-card{padding:22px}
+    .value-card .icon{width:42px;height:42px;font-size:1.2rem}
+    .growth{background:linear-gradient(120deg,#2e1645,#54258a);color:#fff}
+    .growth .section-kicker{color:#edc978}
+    .growth .section-head p{color:#e0d5e9}
+    .growth-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .growth-step{border:1px solid #ffffff30;background:#ffffff0b;border-radius:18px;padding:22px}
+    .step-no{font-size:.78rem;color:#edc978;font-weight:850;letter-spacing:.1em}
+    .growth-step h3{margin:12px 0 8px}
+    .growth-step p{font-size:.88rem;color:#e0d5e9}
+    .career-path{margin-top:30px;padding:20px;border-radius:16px;background:#ffffff12;text-align:center;color:#f2eafa;font-weight:700}
+    .culture{display:grid;grid-template-columns:1fr;gap:0;align-items:center;max-width:900px}
+    .quote{padding:27px;border-left:4px solid var(--gold);background:#fff;border-radius:0 17px 17px 0;box-shadow:var(--shadow);margin:18px 0}
+    .quote p{font-size:1.02rem;font-style:italic;color:#514a58}
+    .quote strong{display:block;color:var(--purple);font-size:.88rem;margin-top:13px}
+    .benefits{background:#f7f3fa}
+    .benefits-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .benefit-card{padding:20px}
+    .jobs-wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .job-card{padding:24px;border:1px solid var(--line);border-radius:19px;background:#fff;display:flex;flex-direction:column;align-items:flex-start}
+    .job-top{display:flex;justify-content:space-between;gap:12px;width:100%;align-items:flex-start}
+    .job-type{background:var(--purple-light);color:var(--purple);font-size:.72rem;font-weight:800;border-radius:999px;padding:6px 10px;white-space:nowrap}
+    .job-meta{display:flex;flex-wrap:wrap;gap:8px 16px;color:var(--muted);font-size:.82rem;margin:12px 0}
+    .job-card p{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+    .job-card .btn{margin-top:auto;padding:10px 17px;font-size:.88rem}
+    .application{background:#f7f3fa}
+    .form-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:35px;align-items:start}
+    .apply-aside{background:linear-gradient(145deg,#321451,#67399a);color:#fff;padding:30px;border-radius:22px;position:sticky;top:105px}
+    .apply-aside p{color:#e5d9ef;margin:12px 0 20px}
+    .apply-aside li{list-style:none;margin:12px 0;color:#f2eafa;font-size:.9rem}
+    .apply-aside li:before{content:"✓";color:#edc978;font-weight:900;margin-right:10px}
+    form{background:#fff;padding:30px;border-radius:22px;box-shadow:var(--shadow)}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+    .field{display:flex;flex-direction:column;gap:7px}
+    .field.full{grid-column:1/-1}
+    label{font-size:.84rem;font-weight:750}
+    input,select,textarea{width:100%;padding:12px 13px;border:1px solid #ded6e5;border-radius:11px;background:#fff;color:var(--ink);outline:none}
+    input:focus,select:focus,textarea:focus{border-color:var(--purple);box-shadow:0 0 0 3px #54258a18}
+    input[type=file]{padding:9px}
+    textarea{resize:vertical;min-height:100px}
+    .form-note{font-size:.78rem;color:var(--muted);margin:12px 0 17px}
+    .form-message{display:none;margin-top:14px;padding:12px;border-radius:10px;background:#edf8ef;color:#216b32;font-size:.9rem}
+    .contact{text-align:center}
+    .contact-box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px;box-shadow:var(--shadow)}
+    .contact-box p{color:var(--muted);margin:8px 0 20px}
+    footer{background:#241039;color:#e9dfef;padding:35px 0}
+    .footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    footer .brand{color:#fff}
+    footer p{font-size:.83rem;color:#cbbbd8}
+    .footer-links{display:flex;gap:18px;font-size:.85rem}
+    .footer-links a:hover{color:#edc978}
+
+    .form-message.error{background:#fff0f0;color:#a32323}
+    .form-message.warning{background:#fff7e6;color:#79520b}
+    .btn:disabled{opacity:.65;cursor:wait;transform:none}
+
+    @media(max-width:900px){
+      .nav-links{gap:13px;font-size:.82rem}.hero-grid{gap:30px}
+      .growth-grid,.benefits-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:720px){
+      .menu-btn{display:block}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:18px 24px 24px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+      .nav-links.open{display:flex}.nav-links a{padding:8px 0}.nav-links .nav-cta{text-align:center}
+      .hero{padding:70px 0}.hero-grid,.about-grid,.culture,.form-layout{grid-template-columns:1fr}
+      section{padding:65px 0}.card-grid,.values-grid{grid-template-columns:repeat(2,1fr)}
+      .jobs-wrap{grid-template-columns:1fr}.apply-aside{position:static}
+    }
+    @media(max-width:480px){
+      .container{width:min(100% - 28px,1140px)}
+      .card-grid,.values-grid,.growth-grid,.benefits-grid,.mission-vision,.form-grid{grid-template-columns:1fr}
+      .field.full{grid-column:auto}h1{font-size:2.7rem}
+      form{padding:21px}
+      .footer-row{align-items:flex-start;flex-direction:column}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">Your next big opportunity could start here — explore careers at Zuhu Hub.</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Zuhu Hub home"><span class="brand-mark">Z</span> Zuhu <span>Hub</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#services">What We Do</a><a href="#growth">Growth</a>
+        <a href="#culture">Our Culture</a><a href="#jobs">Jobs</a><a class="nav-cta" href="#apply">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Careers at Zuhu Hub</div>
+          <h1>Make your career an <em>extraordinary</em> experience.</h1>
+          <p class="hero-copy">We create unforgettable events — and build rewarding careers along the way. Bring your ideas, energy and ambition to a team that makes every moment matter.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#jobs">Explore Open Roles&nbsp; →</a>
+            <a class="btn btn-outline" href="#about">Discover Zuhu Hub</a>
+          </div>
+          <p class="hero-note">Creativity · Collaboration · Career Growth</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <div class="section-kicker">Who we are</div>
+          <h2>We make moments memorable — together.</h2>
+          <p>Zuhu Hub is a modern, hypothetical event management company dedicated to planning and delivering memorable experiences. From corporate conferences and exhibitions to weddings, concerts and private celebrations, we bring ideas to life through creativity, thoughtful planning and teamwork.</p>
+          <p>We believe great events begin with great people. Our career culture encourages curiosity, ownership, learning and collaboration.</p>
+          <div class="mission-vision">
+            <div class="mini-card"><b>Our Vision</b><p>To be a leading event management company known for creativity, innovation and unforgettable experiences.</p></div>
+            <div class="mini-card"><b>Our Mission</b><p>To turn ideas into exceptional events through innovative planning, professional execution and dedicated teamwork.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">What we do</div><h2>Many event experiences. One creative team.</h2><p>Our teams collaborate across different event formats to create experiences that people remember.</p></div>
+        <div class="card-grid">
+          <article class="service-card"><div class="icon">🏢</div><h3>Corporate Events</h3><p>Conferences, seminars, business meetings and company celebrations.</p></article>
+          <article class="service-card"><div class="icon">💍</div><h3>Wedding Planning</h3><p>Thoughtfully planned weddings, destination celebrations and special moments.</p></article>
+          <article class="service-card"><div class="icon">🎉</div><h3>Social Events</h3><p>Birthdays, anniversaries and private celebrations designed around our clients.</p></article>
+          <article class="service-card"><div class="icon">🎤</div><h3>Concerts & Entertainment</h3><p>Live shows, music festivals and engaging entertainment experiences.</p></article>
+          <article class="service-card"><div class="icon">🖼️</div><h3>Exhibition Management</h3><p>Trade shows, exhibitions and product showcases from planning to execution.</p></article>
+          <article class="service-card"><div class="icon">🚀</div><h3>Brand Activation</h3><p>Promotional campaigns and interactive experiences that connect brands with people.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="values">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">What matters to us</div><h2>Our values shape every experience.</h2><p>The principles that guide how we work, grow and support one another.</p></div>
+        <div class="values-grid">
+          <article class="value-card"><div class="icon">💡</div><h3>Creativity</h3><p>We welcome fresh ideas and imaginative solutions.</p></article>
+          <article class="value-card"><div class="icon">🤝</div><h3>Teamwork</h3><p>We work together and celebrate shared achievements.</p></article>
+          <article class="value-card"><div class="icon">⭐</div><h3>Excellence</h3><p>We aim for quality in every detail and every delivery.</p></article>
+          <article class="value-card"><div class="icon">🧭</div><h3>Integrity</h3><p>We act with honesty, respect and accountability.</p></article>
+          <article class="value-card"><div class="icon">⚡</div><h3>Innovation</h3><p>We stay curious and explore better ways to work.</p></article>
+          <article class="value-card"><div class="icon">💜</div><h3>People First</h3><p>We value our employees, clients, partners and communities.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="growth" id="growth">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">Learn, grow, lead</div><h2>Build skills that move your career forward.</h2><p>We aim to create opportunities for employees to learn, take ownership and develop professionally.</p></div>
+        <div class="growth-grid">
+          <article class="growth-step"><div class="step-no">01 / LEARN</div><h3>On-the-job training</h3><p>Gain practical experience by working on real event projects and operations.</p></article>
+          <article class="growth-step"><div class="step-no">02 / DEVELOP</div><h3>Skill workshops</h3><p>Build communication, negotiation, planning and digital marketing skills.</p></article>
+          <article class="growth-step"><div class="step-no">03 / CONNECT</div><h3>Mentorship</h3><p>Learn from experienced colleagues through guidance and feedback.</p></article>
+          <article class="growth-step"><div class="step-no">04 / LEAD</div><h3>Career progression</h3><p>Take on greater responsibility and explore internal growth opportunities.</p></article>
+        </div>
+        <div class="career-path">Example career path: Event Coordinator&nbsp; → &nbsp;Senior Coordinator&nbsp; → &nbsp;Event Manager&nbsp; → &nbsp;Operations Head</div>
+      </div>
+    </section>
+
+    <section id="culture">
+      <div class="container culture">
+        <div>
+          <div class="section-kicker">Life at Zuhu Hub</div><h2>Good people make great events.</h2>
+          <p class="muted">We believe in a supportive and collaborative workplace where people can share ideas, learn from challenges and celebrate wins together.</p>
+          <div class="quote"><p>“Working on event projects gives me the chance to be creative, solve problems and learn something new every day.”</p><strong>— Sample testimonial · Event Coordinator</strong></div>
+          <div class="quote"><p>“The best part is the teamwork. Everyone contributes, and every successful event feels like a shared achievement.”</p><strong>— Sample testimonial · Event Operations</strong></div>
+          <p class="muted" style="font-size:.78rem">Note: These are illustrative testimonials for this hypothetical company. Replace them with real employee feedback if available.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" id="benefits">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">Rewards & recognition</div><h2>We appreciate the people behind the work.</h2><p>Our proposed employee benefits are designed to support contribution, wellbeing and professional development.</p></div>
+        <div class="benefits-grid">
+          <article class="benefit-card"><div class="icon">💰</div><h3>Competitive Pay</h3><p>Salary packages aligned with role and experience.</p></article>
+          <article class="benefit-card"><div class="icon">🏆</div><h3>Performance Rewards</h3><p>Recognition and performance-based incentives.</p></article>
+          <article class="benefit-card"><div class="icon">📚</div><h3>Learning Support</h3><p>Workshops, training and development opportunities.</p></article>
+          <article class="benefit-card"><div class="icon">🌴</div><h3>Paid Leave</h3><p>Annual and personal leave, as per company policy.</p></article>
+          <article class="benefit-card"><div class="icon">🎂</div><h3>Team Celebrations</h3><p>Birthdays, festivals and team-building activities.</p></article>
+          <article class="benefit-card"><div class="icon">🌟</div><h3>Employee Recognition</h3><p>Appreciation for great work and milestone achievements.</p></article>
+          <article class="benefit-card"><div class="icon">🕒</div><h3>Flexible Work</h3><p>Flexible arrangements wherever event operations allow.</p></article>
+          <article class="benefit-card"><div class="icon">📈</div><h3>Career Growth</h3><p>Opportunities to take on new responsibilities and progress.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="jobs">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">Find your role</div><h2>Come create something remarkable.</h2><p>Explore sample opportunities at Zuhu Hub. Select a role to start your application.</p></div>
+        <div class="jobs-wrap">
+          <article class="job-card"><div class="job-top"><h3>Event Coordinator</h3><span class="job-type">Full-time</span></div><div class="job-meta"><span>📍 On-site / Event locations</span><span>Experience: 0–2 years</span></div><p>Coordinate event schedules, vendors, logistics and on-ground activities to support smooth event execution.</p><button class="btn btn-primary apply-job" data-job="Event Coordinator">Apply for this role →</button></article>
+          <article class="job-card"><div class="job-top"><h3>HR Executive</h3><span class="job-type">Full-time</span></div><div class="job-meta"><span>📍 Office-based</span><span>Experience: 0–2 years</span></div><p>Support recruitment, onboarding, employee engagement, HR documentation and learning initiatives.</p><button class="btn btn-primary apply-job" data-job="HR Executive">Apply for this role →</button></article>
+          <article class="job-card"><div class="job-top"><h3>Digital Marketing Executive</h3><span class="job-type">Full-time</span></div><div class="job-meta"><span>📍 Office / Hybrid</span><span>Experience: 1–3 years</span></div><p>Plan digital campaigns, manage social media content and help promote the company's event experiences.</p><button class="btn btn-primary apply-job" data-job="Digital Marketing Executive">Apply for this role →</button></article>
+          <article class="job-card"><div class="job-top"><h3>Event Manager</h3><span class="job-type">Full-time</span></div><div class="job-meta"><span>📍 On-site / Event locations</span><span>Experience: 3–5 years</span></div><p>Lead event planning and delivery, manage budgets and teams, and maintain client relationships.</p><button class="btn btn-primary apply-job" data-job="Event Manager">Apply for this role →</button></article>
+          <article class="job-card"><div class="job-top"><h3>Client Relationship Executive</h3><span class="job-type">Full-time</span></div><div class="job-meta"><span>📍 Office-based</span><span>Experience: 0–2 years</span></div><p>Understand client requirements, coordinate communication and help deliver a positive client experience.</p><button class="btn btn-primary apply-job" data-job="Client Relationship Executive">Apply for this role →</button></article>
+          <article class="job-card"><div class="job-top"><h3>Creative Designer</h3><span class="job-type">Full-time</span></div><div class="job-meta"><span>📍 Office / Hybrid</span><span>Experience: 1–3 years</span></div><p>Create visual concepts, event creatives, presentations and promotional design materials.</p><button class="btn btn-primary apply-job" data-job="Creative Designer">Apply for this role →</button></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="application" id="apply">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">Take the first step</div><h2>Your next chapter starts here.</h2><p>Tell us a little about yourself and the opportunity you're interested in.</p></div>
+        <div class="form-layout">
+          <aside class="apply-aside"><h2>Ready to join the experience?</h2><p>We welcome curious minds, creative thinkers and people who enjoy making things happen.</p><ul><li>Choose the role that interests you</li><li>Share your details and resume</li><li>Our team can follow up with you</li></ul></aside>
+          <form id="applicationForm">
+            <div class="form-grid">
+              <div class="field"><label for="fullName">Full name *</label><input id="fullName" name="fullName" type="text" placeholder="Your full name" required></div>
+              <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+              <div class="field"><label for="phone">Contact number *</label><input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" pattern="[0-9+() -]{8,18}" required></div>
+              <div class="field"><label for="position">Position applied for *</label><select id="position" name="position" required><option value="">Select a position</option><option>Event Coordinator</option><option>HR Executive</option><option>Digital Marketing Executive</option><option>Event Manager</option><option>Client Relationship Executive</option><option>Creative Designer</option></select></div>
+              <div class="field"><label for="education">Education / Qualification *</label><input id="education" name="education" type="text" placeholder="e.g. BBA, MBA, PGDM" required></div>
+              <div class="field"><label for="experience">Work experience</label><select id="experience" name="experience"><option>Fresher</option><option>Less than 1 year</option><option>1–2 years</option><option>3–5 years</option><option>More than 5 years</option></select></div>
+              <div class="field full"><label for="resume">Resume / CV (optional)</label><input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx" aria-describedby="resumeHelp"><small id="resumeHelp" class="muted">PDF, DOC or DOCX · Maximum 5 MB</small></div>
+              <div class="field full"><label for="message">Why would you like to join Zuhu Hub?</label><textarea id="message" name="message" placeholder="Share a few lines about your interest..."></textarea></div>
+            </div>
+            <p class="form-note">By submitting, you agree that Zuhu Hub may use the information you provide to contact you about this application.</p>
+            <button class="btn btn-primary" type="submit">Submit Application&nbsp; →</button>
+            <div class="form-message" id="formMessage" role="status"></div>
+            <p class="form-note">Website demo: this form currently validates your entries in the browser only. It does not send or store applications. Connect a form service or backend before collecting real applications.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-box">
+        <div class="section-kicker">Let's connect</div><h2>Have a question about careers?</h2>
+        <p>We'd love to hear from you. Use the application form above to express your interest.</p>
+        <a class="btn btn-primary" href="#apply">Get in Touch&nbsp; →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <a class="brand" href="#home"><span class="brand-mark">Z</span> Zuhu <span>Hub</span></a>
+      <p>© <span id="year"></span> Zuhu Hub. Create Moments. Build Experiences.</p>
+      <div class="footer-links"><a href="#about">About</a><a href="#jobs">Careers</a><a href="#apply">Apply</a></div>
+    </div>
+  </footer>
+
+  <script>
+    /*
+      ZUHU HUB CAREER WEBSITE
+      -----------------------
+      Static GitHub Pages websites cannot receive applications by themselves.
+
+      To receive applications:
+      1. Create a free form at https://formspree.io/
+      2. Copy your Formspree endpoint (it looks like https://formspree.io/f/xxxxxxxx)
+      3. Paste it below in FORM_ENDPOINT.
+
+      If FORM_ENDPOINT is blank, this page runs in DEMO mode:
+      it validates the form and saves a text-only copy in this browser's
+      localStorage. Demo submissions are NOT sent to the company.
+    */
+    const FORM_ENDPOINT = "";
+
+    // Mobile navigation
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "Open navigation");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    // Job buttons select the relevant role and move the visitor to the form.
+    document.querySelectorAll(".apply-job").forEach(button => {
+      button.addEventListener("click", () => {
+        document.getElementById("position").value = button.dataset.job;
+        document.getElementById("apply").scrollIntoView({ behavior: "smooth" });
+        window.setTimeout(() => document.getElementById("fullName").focus(), 500);
+      });
+    });
+
+    // Resume validation: PDF/DOC/DOCX, maximum 5 MB.
+    const resumeInput = document.getElementById("resume");
+    resumeInput.addEventListener("change", () => {
+      const file = resumeInput.files[0];
+      const message = document.getElementById("formMessage");
+      message.style.display = "none";
+
+      if (!file) return;
+
+      const allowedExtensions = /\.(pdf|doc|docx)$/i;
+      const maxSize = 5 * 1024 * 1024;
+
+      if (!allowedExtensions.test(file.name)) {
+        resumeInput.value = "";
+        message.textContent = "Please upload your resume as a PDF, DOC or DOCX file.";
+        message.className = "form-message error";
+        message.style.display = "block";
+        return;
+      }
+
+      if (file.size > maxSize) {
+        resumeInput.value = "";
+        message.textContent = "Your resume is larger than 5 MB. Please choose a smaller file.";
+        message.className = "form-message error";
+        message.style.display = "block";
+      }
+    });
+
+    // Application form: sends to Formspree if configured; otherwise demo-saves locally.
+    const applicationForm = document.getElementById("applicationForm");
+    const formMessage = document.getElementById("formMessage");
+    const submitButton = applicationForm.querySelector('button[type="submit"]');
+
+    applicationForm.addEventListener("submit", async event => {
+      event.preventDefault();
+
+      if (!applicationForm.reportValidity()) return;
+
+      const resume = resumeInput.files[0];
+      if (resume && resume.size > 5 * 1024 * 1024) {
+        formMessage.textContent = "Your resume must be 5 MB or smaller.";
+        formMessage.className = "form-message error";
+        formMessage.style.display = "block";
+        return;
+      }
+
+      const formData = new FormData(applicationForm);
+      const application = Object.fromEntries(formData.entries());
+      delete application.resume; // Do not put a File object into localStorage.
+      application.submittedAt = new Date().toISOString();
+      application.resumeFileName = resume ? resume.name : "Not provided";
+
+      submitButton.disabled = true;
+      submitButton.textContent = "Submitting…";
+      formMessage.style.display = "none";
+
+      try {
+        if (FORM_ENDPOINT.trim()) {
+          // Formspree receives the form fields and the attached resume, if supplied.
+          const response = await fetch(FORM_ENDPOINT.trim(), {
+            method: "POST",
+            body: formData,
+            headers: { "Accept": "application/json" }
+          });
+
+          if (!response.ok) {
+            throw new Error("The application service could not accept the submission. Please try again.");
+          }
+
+          formMessage.textContent = "Thank you! Your application has been submitted successfully to Zuhu Hub.";
+          formMessage.className = "form-message";
+          applicationForm.reset();
+        } else {
+          // Demo mode: saved only in this browser, not sent to Zuhu Hub.
+          const savedApplications = JSON.parse(localStorage.getItem("zuhuHubApplications") || "[]");
+          savedApplications.push(application);
+          localStorage.setItem("zuhuHubApplications", JSON.stringify(savedApplications));
+
+          formMessage.textContent =
+            "Demo submission saved in this browser only. It has NOT been sent to Zuhu Hub. Connect a Formspree endpoint in the code to receive real applications.";
+          formMessage.className = "form-message warning";
+          applicationForm.reset();
+        }
+      } catch (error) {
+        formMessage.textContent = error.message || "Something went wrong. Please try again.";
+        formMessage.className = "form-message error";
+      } finally {
+        formMessage.style.display = "block";
+        submitButton.disabled = false;
+        submitButton.textContent = "Submit Application →";
+      }
+    });
+
+    // Footer year updates automatically.
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
